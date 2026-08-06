@@ -8,5 +8,4 @@
     <bean id="messageRepository"
           class="edu.co.icesi.repository.MessageRepository" />
 
-
 </beans>
