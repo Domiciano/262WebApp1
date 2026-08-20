@@ -8,4 +8,9 @@
     <bean id="messageRepository"
           class="edu.co.icesi.repository.MessageRepository" />
 
+    <bean id="messagesService"
+          class="edu.co.icesi.service.MessageService">
+        <constructor-arg ref="messageRepository"/>
+    </bean>
+
 </beans>
